@@ -1,0 +1,151 @@
+/* 
+ * Enterprise Queue Management System - Professional Stylesheet
+ * Architecture: Modular, Responsive, and Accessible
+ */
+
+:root {
+  --primary-blue: #2563eb;
+  --primary-hover: #1d4ed8;
+  --success-green: #059669;
+  --bg-slate: #f8fafc;
+  --text-main: #1e293b;
+  --text-muted: #64748b;
+  --priority-red: #dc2626;
+  --card-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --radius: 8px;
+}
+
+body {
+  background-color: var(--bg-slate);
+  color: var(--text-main);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Container Layout */
+div[style*="padding: 20"] {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 32px !important;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: var(--card-shadow);
+}
+
+h2 {
+  font-size: 1.875rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  margin-bottom: 24px;
+  color: var(--text-main);
+  border-bottom: 2px solid var(--bg-slate);
+  padding-bottom: 12px;
+}
+
+h3 {
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  margin-top: 32px;
+  margin-bottom: 12px;
+}
+
+/* Action Buttons */
+button {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 10px 20px;
+  border-radius: var(--radius);
+  transition: all 0.2s ease;
+  border: 1px solid transparent;
+}
+
+/* Call Next Button */
+button:first-of-type {
+  background-color: var(--primary-blue);
+  color: white;
+  box-shadow: 0 2px 4px rgba(37, 99, 235, 0.2);
+}
+
+button:first-of-type:hover {
+  background-color: var(--primary-hover);
+  transform: translateY(-1px);
+}
+
+/* Complete Token Button */
+button:nth-of-type(2) {
+  background-color: white;
+  color: var(--success-green);
+  border: 1px solid var(--success-green);
+}
+
+button:nth-of-type(2):not(:disabled):hover {
+  background-color: var(--success-green);
+  color: white;
+}
+
+button:disabled {
+  background-color: #e2e8f0;
+  color: #94a3b8;
+  border-color: #e2e8f0;
+  cursor: not-allowed;
+  transform: none !important;
+}
+
+/* Token Display Cards */
+p {
+  background: var(--bg-slate);
+  padding: 16px 20px;
+  border-radius: var(--radius);
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin: 0;
+  border-left: 4px solid #cbd5e1;
+}
+
+/* Highlighting "Now Serving" */
+h3:first-of-type + p {
+  background: #eff6ff;
+  border-left-color: var(--primary-blue);
+  color: var(--primary-blue);
+  font-size: 1.5rem;
+}
+
+/* Waiting List */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  background: white;
+  margin-bottom: 8px;
+  padding: 12px 16px;
+  border-radius: 6px;
+  border: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  font-size: 1rem;
+}
+
+li:hover {
+  border-color: var(--primary-blue);
+  background-color: #f8fafc;
+}
+
+/* Priority Badge */
+span[style*="color: red"] {
+  background-color: #fee2e2;
+  color: var(--priority-red) !important;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  padding: 2px 8px;
+  border-radius: 99px;
+  margin-left: 12px;
+  letter-spacing: 0.025em;
+  border: 1px solid #fecaca;
+}

@@ -1,0 +1,44 @@
+/* Google Analytics Dashboard Style */
+.analytics-page {
+  padding: 32px;
+  background: #f8f9fa;
+  min-height: 100vh;
+  font-family: 'Roboto', sans-serif;
+}
+
+.analytics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.chart-container {
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  border: 1px solid #dadce0;
+  box-shadow: 0 1px 2px rgba(60,64,67,0.3);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.chart-container h3 {
+  align-self: flex-start;
+  margin-bottom: 24px;
+  color: #202124;
+  font-size: 18px;
+  font-weight: 500;
+  border-left: 4px solid #1a73e8;
+  padding-left: 12px;
+}
+
+.loading-state {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  color: #5f6368;
+  font-style: italic;
+}

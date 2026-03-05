@@ -1,0 +1,63 @@
+/* 
+ * Professional Navigation Overhaul
+ * Architecture: Segmented Command Bar
+ */
+
+:root {
+  --nav-bg: #1a1a1a;
+  --nav-accent: #3b82f6; /* Modern Blue */
+  --nav-text-dim: #94a3b8;
+  --nav-text-bright: #ffffff;
+}
+
+/* The Container */
+nav[style*="background: #222"] {
+  background: var(--nav-bg) !important;
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+  padding: 12px 0 !important;
+  border-bottom: 1px solid #333;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+/* The Links as "Buttons" */
+nav a {
+  text-decoration: none !important;
+  font-family: 'Inter', -apple-system, sans-serif;
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--nav-text-dim) !important;
+  padding: 10px 24px;
+  margin: 0 5px !important; /* Overriding your marginRight: 20 */
+  border-radius: 6px;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid transparent;
+}
+
+/* Hover State - Glow Effect */
+nav a:hover {
+  color: var(--nav-text-bright) !important;
+  background: rgba(255, 255, 255, 0.05);
+  border-color: #444;
+}
+
+/* Active/Focus State (The Link you clicked) */
+nav a:active, 
+nav a:focus {
+  background: var(--nav-accent);
+  color: white !important;
+  box-shadow: 0 0 15px rgba(59, 130, 246, 0.4);
+  border-color: var(--nav-accent);
+}
+
+/* Mobile refinement */
+@media (max-width: 480px) {
+  nav a {
+    padding: 8px 12px;
+    font-size: 0.7rem;
+    margin: 0 2px !important;
+  }
+}

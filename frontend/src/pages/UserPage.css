@@ -1,0 +1,154 @@
+/* 
+ * User Experience Styling - Queue Management System
+ * Focus: Clarity, Accessibility, and Visual Comfort
+ */
+
+:root {
+  --user-primary: #6366f1; /* Modern Indigo */
+  --user-success: #10b981;
+  --user-bg: #f3f4f6;
+  --card-white: #ffffff;
+  --text-dark: #111827;
+  --text-light: #6b7280;
+  --priority-accent: #ef4444;
+}
+
+/* Base Container */
+div[style*="padding: 20"] {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2rem !important;
+  background-color: var(--user-bg);
+  border-radius: 20px;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  color: var(--text-dark);
+}
+
+h2 {
+  text-align: center;
+  font-size: 1.75rem;
+  margin-bottom: 1.5rem;
+  color: var(--user-primary);
+}
+
+/* Input & Form Area */
+input[type="text"] {
+  width: calc(100% - 22px);
+  padding: 12px;
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+input[type="text"]:focus {
+  outline: none;
+  border-color: var(--user-primary);
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1);
+}
+
+label {
+  display: flex;
+  align-items: center;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 1rem;
+}
+
+/* Generate Button */
+button {
+  width: 100%;
+  margin: 0 !important;
+  padding: 14px;
+  background-color: var(--user-primary);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+}
+
+button:hover {
+  background-color: #4f46e5;
+  transform: translateY(-2px);
+}
+
+/* Your Personal Token Hero Card */
+div[style*="marginTop: 20"] {
+  background: linear-gradient(135deg, #6366f1 0%, #4338ca 100%);
+  color: white;
+  padding: 20px;
+  border-radius: 16px;
+  margin-top: 2rem !important;
+  box-shadow: 0 10px 15px -3px rgba(67, 56, 202, 0.3);
+  text-align: center;
+}
+
+div[style*="marginTop: 20"] h3 {
+  margin: 0;
+  color: white;
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+div[style*="marginTop: 20"] p {
+  font-size: 0.9rem;
+  margin-top: 8px;
+  font-weight: bold;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 5px 12px;
+  border-radius: 20px;
+  display: inline-block;
+}
+
+/* Live Queue Status Section */
+div[style*="marginTop: 30"] {
+  margin-top: 3rem !important;
+  border-top: 1px solid #d1d5db;
+  padding-top: 1rem;
+}
+
+h3 {
+  font-size: 1rem;
+  color: var(--text-light);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-top: 1.5rem;
+}
+
+p {
+  background: white;
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-weight: 600;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+/* Priority Indicator */
+span[style*="color: red"] {
+  background-color: #fee2e2;
+  color: var(--priority-accent) !important;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  margin-left: 8px;
+}
+
+/* Waiting List Items */
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  background: white;
+  margin-bottom: 6px;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  border-left: 4px solid #e5e7eb;
+}
